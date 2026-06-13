@@ -1,0 +1,6 @@
+com.example.viewer:style/AppTheme = 0x7f040000
+com.example.viewer:id/refresh = 0x7f010001
+com.example.viewer:string/app_name = 0x7f030000
+com.example.viewer:layout/activity_main = 0x7f020000
+com.example.viewer:id/status = 0x7f010002
+com.example.viewer:id/content = 0x7f010000

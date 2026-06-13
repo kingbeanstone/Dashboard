@@ -1,0 +1,4 @@
+com.example.indexer:style/AppTheme = 0x7f040000
+com.example.indexer:string/app_name = 0x7f030000
+com.example.indexer:layout/activity_main = 0x7f020000
+com.example.indexer:id/status = 0x7f010000

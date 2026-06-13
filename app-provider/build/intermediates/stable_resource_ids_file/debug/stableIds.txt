@@ -1,0 +1,4 @@
+com.example.provider:string/app_name = 0x7f030000
+com.example.provider:style/AppTheme = 0x7f040000
+com.example.provider:layout/activity_main = 0x7f020000
+com.example.provider:id/status = 0x7f010000
